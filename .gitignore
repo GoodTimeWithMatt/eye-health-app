@@ -1,0 +1,20 @@
+# 비밀키와 환경변수
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node.js / Expo
+node_modules/
+.expo/
+dist/
+
+# 운영체제와 편집기 임시 파일
+.DS_Store
+Thumbs.db
+.vscode/
